@@ -7,7 +7,7 @@ Welcome to the Preservatives-Thickeners-and-Sweeteners wiki!
 It includes both artificially synthesized substances and natural substances. 
 The purpose of adding additives to food is to improve food quality and color, aroma, and taste, as well as to meet the needs of antisepsis, preservation, and processing technology.
 
-## Preservatives
+## 
 Preservatives refer to natural or synthetic chemical components added to food, medicines, pigments, and biological specimens, to delay the spoilage caused by microbial growth or chemical changes. Nitrite and sulfur dioxide are commonly used preservatives. Food preservatives can inhibit microbial activity, prevent food spoilage, and prolong the shelf life of food.
 
 ## Thickeners
